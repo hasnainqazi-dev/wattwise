@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Ignore source data files while preserving the raw data folder placeholders
+Layer2/dataset/*/raw/*
+!Layer2/dataset/*/raw/.gitkeep
+
+# The database is created by Layer3/app.py
+Layer2/database/*.db

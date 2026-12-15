@@ -1,0 +1,11 @@
+item,slab_start,slab_end,rate_per_unit
+slab,1,100,7.74
+slab,101,200,10.06
+slab,201,300,12.15
+slab,301,400,19.55
+slab,401,500,22.65
+slab,501,600,24.24
+slab,601,700,26.00
+slab,701,,30.00
+fixed_charge,,,150
+tax_percent,,,17

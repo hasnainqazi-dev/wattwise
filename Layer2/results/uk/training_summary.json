@@ -1,0 +1,100 @@
+{
+  "dataset": "London Smart Meters (UK)",
+  "households": 300,
+  "rows": 174000,
+  "test_start": "2013-10-01",
+  "regression_features": [
+    "lag_1",
+    "lag_7",
+    "rolling_mean_7",
+    "is_holiday",
+    "dow_tue",
+    "dow_wed",
+    "dow_thu",
+    "dow_fri",
+    "dow_sat",
+    "dow_sun"
+  ],
+  "regression_scores": {
+    "Linear Regression (train)": {
+      "MAE": 1.7365,
+      "RMSE": 2.9566,
+      "R2": 0.8472
+    },
+    "Linear Regression (UK test)": {
+      "MAE": 1.9976,
+      "RMSE": 3.8569,
+      "R2": 0.8328
+    },
+    "Baseline: same as yesterday (UK test)": {
+      "MAE": 2.2902,
+      "RMSE": 4.0746,
+      "R2": 0.8133
+    }
+  },
+  "monthly_classification": {
+    "positive_label": "monthly total above training-period median",
+    "training_month_median_kwh": 232.1024999,
+    "features": [
+      "first_week_kwh",
+      "month_sin",
+      "month_cos"
+    ],
+    "train_rows": 4500,
+    "test_rows": 1200,
+    "scores": {
+      "accuracy": 0.9516666666666667,
+      "precision_high": 0.9607843137254902,
+      "recall_high": 0.9521674140508222,
+      "f1_high": 0.9564564564564565,
+      "majority_baseline_accuracy": 0.4425
+    },
+    "confusion_matrix_actual_typical_high_predicted_typical_high": [
+      [
+        505,
+        26
+      ],
+      [
+        32,
+        637
+      ]
+    ]
+  },
+  "usage_clusters": {
+    "algorithm": "KMeans",
+    "k": 3,
+    "features": [
+      "mean_daily_kwh",
+      "daily_std_kwh",
+      "weekend_weekday_ratio"
+    ],
+    "fit_period": "before 2013-10-01",
+    "silhouette": 0.3923653760081527,
+    "profiles": [
+      {
+        "cluster_id": 2,
+        "usage_group": "Weekend-heavy",
+        "households": 54,
+        "mean_daily_kwh": 7.4101,
+        "daily_std_kwh": 2.5969,
+        "weekend_weekday_ratio": 1.3087
+      },
+      {
+        "cluster_id": 1,
+        "usage_group": "Balanced",
+        "households": 200,
+        "mean_daily_kwh": 7.5357,
+        "daily_std_kwh": 2.2403,
+        "weekend_weekday_ratio": 1.0085
+      },
+      {
+        "cluster_id": 0,
+        "usage_group": "Higher-use",
+        "households": 46,
+        "mean_daily_kwh": 18.671,
+        "daily_std_kwh": 9.3673,
+        "weekend_weekday_ratio": 1.0354
+      }
+    ]
+  }
+}
