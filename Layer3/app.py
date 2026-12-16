@@ -1,7 +1,7 @@
 """WattWise API and runtime helpers for regression, classification, and clusters.
 
 Run from the repository root with ``python Layer3/app.py``. UK models are
-trained in the ``UK_Training_Test.ipynb`` , saved to the ``Layer2/models``.
+trained in the ``UK_Training_Test.ipynb`` ,and saved to the ``Layer2/models``.
 """
 
 from __future__ import annotations
@@ -52,7 +52,7 @@ class Tariff:
             if end is None or units <= end:
                 return number
 
-    def limit(self, number):
+    def limit(self,number):
         end = self.slabs[number - 1][1]
         return math.inf if end is None else end
 
