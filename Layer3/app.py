@@ -1,7 +1,7 @@
 """WattWise API and runtime helpers for regression, classification, and clusters.
 
 Run from the repository root with ``python Layer3/app.py``. UK models are
-trained in ``UK_Training_Test.ipynb`` and saved to ``Layer2/models``.
+trained in the ``UK_Training_Test.ipynb`` and saved to the ``Layer2/models``.
 """
 
 from __future__ import annotations
@@ -31,7 +31,7 @@ DEMO_APPLIANCES = [("Refrigerator", 150, 8), ("LED lights", 60, 6), ("Television
 
 
 class Tariff:
-    """Simple progressive tariff loaded from the project's example tariff CSV."""
+    """Simple progressive tarif loaded from the project's example tariff CSV."""
 
     def __init__(self, slabs, fixed_charge=0.0, tax_percent=0.0):
         self.slabs = slabs
@@ -334,7 +334,7 @@ def add_demo_household(db):
 
 
 def build_report(model):
-    """UK-only summaries for the three models consumed by the report page."""
+    """UK-only summaries for the 3 models consumed by the report page."""
     clean_file = UK_DIR / "clean_daily.csv"
     clean = pd.read_csv(clean_file, parse_dates=["day"]) if clean_file.exists() else pd.DataFrame()
     result_file = DATA / "results" / "uk" / "forecast_results.csv"
