@@ -4,7 +4,7 @@ WattWise is a UK household electricity project with three machine-learning tasks
 
 ## The three model tasks
 
-1. **Linear Regression** predicts next-day household use in kWh from recent daily use and calendar features. The app can repeat this daily prediction to estimate the remaining month; this is not a separately trained monthly regression model.
+1. **Linear Regression** predicts next_day household use in kWh from recent daily use and calendar features. The app can repeat this daily prediction to estimate the remaining month; this is not a separately trained monthly regression model.
 2. **Logistic Regression** uses the first seven days of a month to classify whether that month's final total is likely to be above the median monthly use in the training period. The training-only cutoff is about 232.10 kWh.
 3. **K-means** groups household usage patterns using average daily use, day-to-day variation, and the weekend-to-weekday use ratio. The group names are assigned after clustering: Balanced, Weekend-heavy, and Higher-use.
 
