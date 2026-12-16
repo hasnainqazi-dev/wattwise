@@ -1,6 +1,6 @@
 # Layer2 data, models, and runtime files
 
-Layer2 stores the UK inputs and outputs used by the training notebook and API.
+Layer 2 stores the UK inputs and outputs used by the training notebook and API.
 
 ```text
 Layer2/
