@@ -1,7 +1,7 @@
 """WattWise API and runtime helpers for regression, classification, and clusters.
 
 Run from the repository root with ``python Layer3/app.py``. UK models are
-trained in the ``UK_Training_Test.ipynb`` and saved to the ``Layer2/models``.
+trained in the ``UK_Training_Test.ipynb`` , saved to the ``Layer2/models``.
 """
 
 from __future__ import annotations
@@ -105,13 +105,12 @@ class Database:
             return [dict(r) for r in db.execute("""SELECT h.id,h.name,COUNT(r.date) readings,MAX(r.date) last_date
               FROM households h LEFT JOIN readings r ON r.household_id=h.id GROUP BY h.id ORDER BY h.id""")]
 
-    def household(self, home_id):
+    def household(self,home_id):
         with self.connect() as db:
             row = db.execute("SELECT * FROM households WHERE id=?", (home_id,)).fetchone()
         if row is None:
             return None
         return dict(row)
-
     def add_household(self, name):
         with self.connect() as db:
             cur = db.execute("INSERT INTO households(name) VALUES(?)", (name,))
