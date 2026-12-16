@@ -1,7 +1,7 @@
 """WattWise API and runtime helpers for regression, classification, and clusters.
 
 Run from the repository root with ``python Layer3/app.py``. UK models are
-trained in the ``UK_Training_Test.ipynb`` ,and saved to the ``Layer2/models``.
+trained in the ``UK_Training_Test.ipynb``and , saved to the ``Layer2/models``.
 """
 
 from __future__ import annotations
